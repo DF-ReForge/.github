@@ -4,9 +4,7 @@
 
 *Strike the earth. Reforge the engine.*
 
-> Urist McMechanic has been taken by a strange mood!
-
-> He has claimed a GPU.
+> Urist McMechanic has been taken by a strange mood! He has claimed a GPU.
 
 We're reverse engineering Dwarf Fortress and testing faster ways to run the simulation in Rust. The dream is a fortress of thousands where Urist can still pull the lever in time.
 
