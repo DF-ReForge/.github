@@ -4,7 +4,13 @@
 
 *Strike the earth. Reforge the engine.*
 
-We investigate what slows down large Dwarf Fortress simulations. Through reverse engineering and experiments in Rust, we aim to make each tick faster while preserving what happens inside the fortress.
+> Urist McMechanic has been taken by a strange mood!
+
+> He has claimed a CPU core.
+
+We're reverse engineering Dwarf Fortress and testing faster ways to run the simulation in Rust. The dream is a fortress of thousands where Urist can still pull the lever in time.
+
+Which lever he pulls remains entirely his business.
 
 [Explore the project](https://github.com/DF-ReForge/reforge) · [Browse the artwork](https://github.com/DF-ReForge/reforge/tree/main/artwork)
 
